@@ -1,4 +1,3 @@
-cat << 'EOF' > group.py
 class student:
     def __init__(self, name="олег"):
         self.name = name
@@ -30,4 +29,3 @@ s4 = student("оля")
 my_group = group("python-1")
 my_group.add_students(s1, s2, s3, s4)
 my_group.print_students()
-EOF
